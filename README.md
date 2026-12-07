@@ -7,6 +7,14 @@ Praktikumsaufgabe zu Neuronalen Netzen.
 - Die Abhängigkeiten in der `requirements.txt` sind auf **Python 3.13.9** abgestimmt.
 - Falls bei der Installation der Pakete Probleme auftreten, stelle sicher, dass Python 3.13.9 installiert und für die virtuelle Umgebung verwendet wird.
 - Achte darauf, dass die virtuelle Umgebung vor der Installation der Pakete aktiviert ist.
+- Abhängig von der Systemkonfiguration und den gesetzten Umgebungsvariablen kann es unter Windows erforderlich sein, statt python den Befehl py zu verwenden.
+```powershell
+python --version   
+```
+oder
+```powershell
+py --version   
+```
 
 ## 2. Installation
 ### 2.1 Python-Version prüfen
